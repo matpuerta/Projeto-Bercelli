@@ -1,0 +1,8 @@
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\bin\Debug\HelloWorld.exe.config
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\bin\Debug\HelloWorld.exe
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\bin\Debug\HelloWorld.pdb
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\obj\Debug\HelloWorld.csproj.AssemblyReference.cache
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\obj\Debug\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\obj\Debug\HelloWorld.exe
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\obj\Debug\HelloWorld.pdb
+C:\Users\matheus.rpuerta\source\repos\HelloWorld\HelloWorld\obj\Debug\HelloWorld.exe.config
